@@ -1,0 +1,19 @@
+# Python & IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Uncompressed files >100 MB (exceed GitHub's 100 MB file limit; .zip versions are tracked instead)
+bts_2015_jan_nov.csv
+bts_2015_structured.csv
+bts_2015_preprocessed.csv
+
+# Extracted raw .asc directories (duplicates of ONTIME.TD.2015*.zip)
+raw/
+ONTIME.TD.201501.REL02.04APR2015/
+ONTIME.TD.201512.REL02.09FEB2016/
